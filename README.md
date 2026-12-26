@@ -1,11 +1,18 @@
-# Relicário: atualizações
+# Relicário
+
+**[Baixar o Relicário para Windows](https://github.com/vinipontes98-pixel/relicario-atualizacoes/raw/main/Relicario-Instalar.exe)**
+
+Abra o arquivo baixado e siga as telas. Ele busca o resto do app sozinho (cerca de 150 MB). Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informações** e em **Executar assim mesmo**: o instalador não tem assinatura digital paga.
+
+## O que há aqui
 
 Pacotes que o app **Relicário** baixa para se atualizar sozinho. O Relicário é um overlay de preços para Path of Exile 2 no Windows.
 
 - `ultima.json`: a versão mais nova, o que mudou nela e os pacotes, com tamanho e SHA-256.
 - `candidata.json`: a próxima versão, ainda em teste. Os apps instalados não olham este arquivo.
+- `Relicario-Instalar.exe` e `instalador/`: o instalador e as partes do app que ele baixa.
 - `pacotes/`: os arquivos em si. Eles atualizam um Relicário já instalado; sozinhos, não instalam o app.
 
-Não é preciso baixar nada daqui: quem tem a versão 1.6.0 ou mais nova recebe tudo pelo próprio app.
+Quem já tem o app não precisa baixar nada: a partir da versão 1.6.0 ele se atualiza sozinho.
 
 O Relicário é um projeto de fã, sem ligação com a Grinding Gear Games.
