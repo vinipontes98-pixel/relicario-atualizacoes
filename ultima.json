@@ -1,20 +1,20 @@
 {
-  "versao": "1.6.1",
+  "versao": "1.6.2",
   "novidades": [
-    "Controle: agora tem uma parte só dele em Configurações, com o que cada botão faz.",
-    "O menu lateral mostra o botão de avaliar quando há um controle ligado, e o tutorial também fala dele.",
-    "Se o app não conseguir ler o controle no seu computador, ele diz o motivo em vez de esconder a opção."
+    "Baú: quem tem muitos itens agora vê todos. Antes a leitura parava em 2.000 itens, ou até antes disso.",
+    "Avaliar item: quando o poe.ninja trava, o preço continua saindo em menos de um segundo em vez de esperar 6 segundos.",
+    "Baú e Mercado: se o poe.ninja não responder, os itens aparecem assim mesmo e o aviso vem logo, sem minutos de espera."
   ],
   "pacotes": [
     {
       "base": "electron-45.8.2_tradutor-13f6ff4888fb",
-      "tamanho": 13860836,
-      "sha256": "6a3e27ee623f37871d5f2f75153acabdd4ea4cffcb3628d90e1712b5403c5763",
+      "tamanho": 13860672,
+      "sha256": "85d318e522e633ece22cd0295995ab4229a494e2dd9fe07d52563acb9698844d",
       "partes": [
         {
-          "arquivo": "pacotes/Relicario-Atualizacao-1.6.1.exe",
-          "tamanho": 13860836,
-          "sha256": "6a3e27ee623f37871d5f2f75153acabdd4ea4cffcb3628d90e1712b5403c5763"
+          "arquivo": "pacotes/Relicario-Atualizacao-1.6.2.exe",
+          "tamanho": 13860672,
+          "sha256": "85d318e522e633ece22cd0295995ab4229a494e2dd9fe07d52563acb9698844d"
         }
       ]
     }
