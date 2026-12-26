@@ -1,19 +1,20 @@
 {
-  "versao": "1.8.1",
+  "versao": "1.8.2",
   "novidades": [
-    "Tela piscando: o app não usa mais a placa de vídeo para se desenhar, o que fazia a tela piscar por cima do jogo em alguns computadores. Dá para religar em Configurações, Avançado, Aceleração de hardware.",
-    "Avaliar item: a janela já abre pronta e no tamanho certo, sem pular de tamanho várias vezes."
+    "Build, Habilidades: as gemas de reforço agora têm número de prioridade, na ordem do guia. Comece pela 1.",
+    "Efeitos com explicação agora ficam em amarelo, em todas as abas e na janela de avaliar item.",
+    "Mais efeitos explicados: Enfraquecimento, Grilhões Temporais e Fraqueza Elemental na aba Mapas, e também congelar, eletrificados, cargas de tolerância, clamor, totem e muitos outros."
   ],
   "pacotes": [
     {
       "base": "electron-45.8.2_tradutor-13f6ff4888fb",
-      "tamanho": 14024941,
-      "sha256": "3e23b06d049f3cc9ea8bb63e3d9755a8f566209155d82c4b1bc55a022e9b2c06",
+      "tamanho": 14026684,
+      "sha256": "2a4bac3e4e70536fd6878bfadd9a8127449c819601ed20e0a7a81e7a10aa766c",
       "partes": [
         {
-          "arquivo": "pacotes/Relicario-Atualizacao-1.8.1.exe",
-          "tamanho": 14024941,
-          "sha256": "3e23b06d049f3cc9ea8bb63e3d9755a8f566209155d82c4b1bc55a022e9b2c06"
+          "arquivo": "pacotes/Relicario-Atualizacao-1.8.2.exe",
+          "tamanho": 14026684,
+          "sha256": "2a4bac3e4e70536fd6878bfadd9a8127449c819601ed20e0a7a81e7a10aa766c"
         }
       ]
     }
