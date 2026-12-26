@@ -1,20 +1,20 @@
 {
-  "versao": "1.6.2",
+  "versao": "1.7.0",
   "novidades": [
-    "Baú: quem tem muitos itens agora vê todos. Antes a leitura parava em 2.000 itens, ou até antes disso.",
-    "Avaliar item: quando o poe.ninja trava, o preço continua saindo em menos de um segundo em vez de esperar 6 segundos.",
-    "Baú e Mercado: se o poe.ninja não responder, os itens aparecem assim mesmo e o aviso vem logo, sem minutos de espera."
+    "Pedra-guia perigosa: ao avaliar uma pedra-guia, a janela mostra os modificadores em vermelho, amarelo ou verde. Você escolhe a cor de cada um e o app lembra.",
+    "Nova aba Mapas: marque o que evita e o que quer, e copie o texto pronto para colar na busca do baú ou do vendedor, em português ou inglês.",
+    "Baú, Histórico: gráfico do valor por dia, o que subiu, o que caiu e o ganho da sessão."
   ],
   "pacotes": [
     {
       "base": "electron-45.8.2_tradutor-13f6ff4888fb",
-      "tamanho": 13860672,
-      "sha256": "85d318e522e633ece22cd0295995ab4229a494e2dd9fe07d52563acb9698844d",
+      "tamanho": 13880317,
+      "sha256": "077ffc2aab6bbdd83d9d7dafc30b50f820b5ab9f5d5475c391578a22cbd7b2b4",
       "partes": [
         {
-          "arquivo": "pacotes/Relicario-Atualizacao-1.6.2.exe",
-          "tamanho": 13860672,
-          "sha256": "85d318e522e633ece22cd0295995ab4229a494e2dd9fe07d52563acb9698844d"
+          "arquivo": "pacotes/Relicario-Atualizacao-1.7.0.exe",
+          "tamanho": 13880317,
+          "sha256": "077ffc2aab6bbdd83d9d7dafc30b50f820b5ab9f5d5475c391578a22cbd7b2b4"
         }
       ]
     }
