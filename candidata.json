@@ -1,18 +1,21 @@
 {
-  "versao": "1.9.2",
+  "versao": "1.9.3",
   "novidades": [
-    "Jornada: no Guia da campanha, Marcar pelo poe.ninja lê o seu personagem público e marca os bônus permanentes que ele já pegou. Também diz quais não constam no perfil e quantos pontos de passiva parecem faltar, sem desmarcar nada."
+    "Build: os itens agora mostram a ficha de cima (armadura, evasão, escudo de energia, dano, crítico e velocidade), o que cada um exige e o efeito de cada runa. Quando o site não informa o total, o app calcula; o sinal ≈ marca conta aproximada.",
+    "Build: as joias trazem os atributos e o raio, com os nomes oficiais em português.",
+    "Build: o conjunto de armas não passa mais do limite. No Mobalytics, a passiva de onde cada ramo sai era contada de novo.",
+    "Build, Maxroll: o que o autor pede em cada peça, a ordem das gemas, as notas da build e as mudanças no guia. As builds já guardadas são lidas de novo sozinhas ao abrir."
   ],
   "pacotes": [
     {
       "base": "electron-45.8.2_tradutor-13f6ff4888fb",
-      "tamanho": 14109606,
-      "sha256": "26df5b57a9f306c3ba0d1c9996aced9ba4cceacccf49a8b2a64cf041acd7eac1",
+      "tamanho": 14163494,
+      "sha256": "7ea0ca3e295bbf48efb54612a22609bd3548abceff2fddc7765ad34d2d32b870",
       "partes": [
         {
-          "arquivo": "pacotes/Relicario-Atualizacao-1.9.2.exe",
-          "tamanho": 14109606,
-          "sha256": "26df5b57a9f306c3ba0d1c9996aced9ba4cceacccf49a8b2a64cf041acd7eac1"
+          "arquivo": "pacotes/Relicario-Atualizacao-1.9.3.exe",
+          "tamanho": 14163494,
+          "sha256": "7ea0ca3e295bbf48efb54612a22609bd3548abceff2fddc7765ad34d2d32b870"
         }
       ]
     }
