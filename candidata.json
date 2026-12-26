@@ -1,20 +1,19 @@
 {
-  "versao": "1.8.0",
+  "versao": "1.8.1",
   "novidades": [
-    "Efeitos explicados em todas as abas e na janela de avaliação: pare o mouse numa palavra sublinhada (Enfraquecimento, Sangramento, Fúria…) e leia o que ela faz, em português.",
-    "Na árvore de passivas, no baú, no mercado e nas gemas, os efeitos aparecem ao lado da descrição. Segure Alt para fixar e passar o mouse nas palavras.",
-    "No controle, aperte LT (L2) para explicar os efeitos da linha."
+    "Tela piscando: o app não usa mais a placa de vídeo para se desenhar, o que fazia a tela piscar por cima do jogo em alguns computadores. Dá para religar em Configurações, Avançado, Aceleração de hardware.",
+    "Avaliar item: a janela já abre pronta e no tamanho certo, sem pular de tamanho várias vezes."
   ],
   "pacotes": [
     {
       "base": "electron-45.8.2_tradutor-13f6ff4888fb",
-      "tamanho": 14023855,
-      "sha256": "28e62a84417b2c60f463a1179dead59012dc559d19899008faa13a6d5dc025cb",
+      "tamanho": 14024941,
+      "sha256": "3e23b06d049f3cc9ea8bb63e3d9755a8f566209155d82c4b1bc55a022e9b2c06",
       "partes": [
         {
-          "arquivo": "pacotes/Relicario-Atualizacao-1.8.0.exe",
-          "tamanho": 14023855,
-          "sha256": "28e62a84417b2c60f463a1179dead59012dc559d19899008faa13a6d5dc025cb"
+          "arquivo": "pacotes/Relicario-Atualizacao-1.8.1.exe",
+          "tamanho": 14024941,
+          "sha256": "3e23b06d049f3cc9ea8bb63e3d9755a8f566209155d82c4b1bc55a022e9b2c06"
         }
       ]
     }
