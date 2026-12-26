@@ -8,13 +8,13 @@
   "pacotes": [
     {
       "base": "electron-45.8.2_tradutor-13f6ff4888fb",
-      "tamanho": 13859622,
-      "sha256": "fbfb45ec845154f1c3661d59a8d58285a7514be82f1aefa4c63a2e571309ae95",
+      "tamanho": 13860672,
+      "sha256": "85d318e522e633ece22cd0295995ab4229a494e2dd9fe07d52563acb9698844d",
       "partes": [
         {
           "arquivo": "pacotes/Relicario-Atualizacao-1.6.2.exe",
-          "tamanho": 13859622,
-          "sha256": "fbfb45ec845154f1c3661d59a8d58285a7514be82f1aefa4c63a2e571309ae95"
+          "tamanho": 13860672,
+          "sha256": "85d318e522e633ece22cd0295995ab4229a494e2dd9fe07d52563acb9698844d"
         }
       ]
     }
