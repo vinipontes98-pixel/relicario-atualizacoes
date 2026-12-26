@@ -1,18 +1,24 @@
 {
-  "versao": "1.8.3",
+  "versao": "1.9.0",
   "novidades": [
-    "Avaliar item: a janela agora sempre vem para a frente. Às vezes ela abria escondida atrás do jogo ou de outro programa que também fica por cima de tudo."
+    "Aba nova, Jornada: diário de mapas (tempo, mortes e mapas por hora), quanto de experiência você perde pela área e o guia da campanha com os bônus permanentes que faltam.",
+    "Tábuas: ao avaliar uma, a janela diz se ela é Ótima, Ok ou Ruim. A avaliação já vem pronta e muda na aba Mapas.",
+    "Build, Meu personagem: compara o seu equipamento com o da build e mostra a próxima troca.",
+    "Avaliar item: Ajuda de criação, com o nível de cada atributo e o que ainda pode sair no item.",
+    "Mercado: alerta de preço nos favoritos. Buscador: buscas salvas, com aviso de item novo no seu orçamento.",
+    "Baú: Vale a pena vender? lista o que você anunciou muito abaixo ou acima do mercado.",
+    "Instalador: quando o Windows não deixa gravar na pasta escolhida, ele oferece a pasta certa em vez de parar com erro."
   ],
   "pacotes": [
     {
       "base": "electron-45.8.2_tradutor-13f6ff4888fb",
-      "tamanho": 14027679,
-      "sha256": "0e9f2560378c640ce09446e1125ce6304b071813c4f11f4992278a34ac7a3d2a",
+      "tamanho": 14104479,
+      "sha256": "8a25ce8692095576fd40023794cc5dc4d6659665ee8fee8c473a76d692ecd5cc",
       "partes": [
         {
-          "arquivo": "pacotes/Relicario-Atualizacao-1.8.3.exe",
-          "tamanho": 14027679,
-          "sha256": "0e9f2560378c640ce09446e1125ce6304b071813c4f11f4992278a34ac7a3d2a"
+          "arquivo": "pacotes/Relicario-Atualizacao-1.9.0.exe",
+          "tamanho": 14104479,
+          "sha256": "8a25ce8692095576fd40023794cc5dc4d6659665ee8fee8c473a76d692ecd5cc"
         }
       ]
     }
