@@ -1,0 +1,21 @@
+{
+  "versao": "1.6.0",
+  "novidades": [
+    "O app agora se atualiza sozinho: baixa a versão nova em segundo plano e avisa quando estiver pronta.",
+    "Nova parte Atualizações em Configurações, com a versão instalada, o que mudou e a opção de desligar."
+  ],
+  "pacotes": [
+    {
+      "base": "electron-45.8.2_tradutor-13f6ff4888fb",
+      "tamanho": 13859497,
+      "sha256": "35f9061608c5a0aba8f6ce59b8b69daa5dc88508accae9ee3407cd0cb603760f",
+      "partes": [
+        {
+          "arquivo": "pacotes/Relicario-Atualizacao-1.6.0.exe",
+          "tamanho": 13859497,
+          "sha256": "35f9061608c5a0aba8f6ce59b8b69daa5dc88508accae9ee3407cd0cb603760f"
+        }
+      ]
+    }
+  ]
+}
