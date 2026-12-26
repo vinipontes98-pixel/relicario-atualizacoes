@@ -1,18 +1,18 @@
 {
-  "versao": "1.9.1",
+  "versao": "1.9.2",
   "novidades": [
-    "Build: botão Copiar código do PoB, em Meu personagem e em qualquer personagem do poe.ninja aberto na aba. Cole no Path of Building 2 para levar o personagem inteiro."
+    "Jornada: no Guia da campanha, Marcar pelo poe.ninja lê o seu personagem público e marca os bônus permanentes que ele já pegou. Também diz quais não constam no perfil e quantos pontos de passiva parecem faltar, sem desmarcar nada."
   ],
   "pacotes": [
     {
       "base": "electron-45.8.2_tradutor-13f6ff4888fb",
-      "tamanho": 14107460,
-      "sha256": "c4d9e2f866400eb572b7dbebddd842efb322ff5a7c2bcc5284c67d5deaa3f684",
+      "tamanho": 14109606,
+      "sha256": "26df5b57a9f306c3ba0d1c9996aced9ba4cceacccf49a8b2a64cf041acd7eac1",
       "partes": [
         {
-          "arquivo": "pacotes/Relicario-Atualizacao-1.9.1.exe",
-          "tamanho": 14107460,
-          "sha256": "c4d9e2f866400eb572b7dbebddd842efb322ff5a7c2bcc5284c67d5deaa3f684"
+          "arquivo": "pacotes/Relicario-Atualizacao-1.9.2.exe",
+          "tamanho": 14109606,
+          "sha256": "26df5b57a9f306c3ba0d1c9996aced9ba4cceacccf49a8b2a64cf041acd7eac1"
         }
       ]
     }
