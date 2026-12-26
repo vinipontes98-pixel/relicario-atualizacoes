@@ -8,13 +8,13 @@
   "pacotes": [
     {
       "base": "electron-45.8.2_tradutor-13f6ff4888fb",
-      "tamanho": 13880317,
-      "sha256": "077ffc2aab6bbdd83d9d7dafc30b50f820b5ab9f5d5475c391578a22cbd7b2b4",
+      "tamanho": 13880812,
+      "sha256": "e7b5dcb11f14a4427ea27f738aa04214275db4a85d11ced3f8dee013365266be",
       "partes": [
         {
           "arquivo": "pacotes/Relicario-Atualizacao-1.7.0.exe",
-          "tamanho": 13880317,
-          "sha256": "077ffc2aab6bbdd83d9d7dafc30b50f820b5ab9f5d5475c391578a22cbd7b2b4"
+          "tamanho": 13880812,
+          "sha256": "e7b5dcb11f14a4427ea27f738aa04214275db4a85d11ced3f8dee013365266be"
         }
       ]
     }
