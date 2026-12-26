@@ -12,13 +12,13 @@
   "pacotes": [
     {
       "base": "electron-45.8.2_tradutor-13f6ff4888fb",
-      "tamanho": 14104479,
-      "sha256": "8a25ce8692095576fd40023794cc5dc4d6659665ee8fee8c473a76d692ecd5cc",
+      "tamanho": 14109229,
+      "sha256": "6e2139f8e1aed7f75fe3997bb88682c25a3d2270664d9d5846fd1f2f1e7843ef",
       "partes": [
         {
           "arquivo": "pacotes/Relicario-Atualizacao-1.9.0.exe",
-          "tamanho": 14104479,
-          "sha256": "8a25ce8692095576fd40023794cc5dc4d6659665ee8fee8c473a76d692ecd5cc"
+          "tamanho": 14109229,
+          "sha256": "6e2139f8e1aed7f75fe3997bb88682c25a3d2270664d9d5846fd1f2f1e7843ef"
         }
       ]
     }
