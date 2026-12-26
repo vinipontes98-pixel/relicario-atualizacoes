@@ -1,20 +1,20 @@
 {
-  "versao": "1.7.0",
+  "versao": "1.8.0",
   "novidades": [
-    "Pedra-guia perigosa: ao avaliar uma pedra-guia, a janela mostra os modificadores em vermelho, amarelo ou verde. Você escolhe a cor de cada um e o app lembra.",
-    "Nova aba Mapas: marque o que evita e o que quer, e copie o texto pronto para colar na busca do baú ou do vendedor, em português ou inglês.",
-    "Baú, Histórico: gráfico do valor por dia, o que subiu, o que caiu e o ganho da sessão."
+    "Efeitos explicados em todas as abas e na janela de avaliação: pare o mouse numa palavra sublinhada (Enfraquecimento, Sangramento, Fúria…) e leia o que ela faz, em português.",
+    "Na árvore de passivas, no baú, no mercado e nas gemas, os efeitos aparecem ao lado da descrição. Segure Alt para fixar e passar o mouse nas palavras.",
+    "No controle, aperte LT (L2) para explicar os efeitos da linha."
   ],
   "pacotes": [
     {
       "base": "electron-45.8.2_tradutor-13f6ff4888fb",
-      "tamanho": 13880812,
-      "sha256": "e7b5dcb11f14a4427ea27f738aa04214275db4a85d11ced3f8dee013365266be",
+      "tamanho": 14023855,
+      "sha256": "28e62a84417b2c60f463a1179dead59012dc559d19899008faa13a6d5dc025cb",
       "partes": [
         {
-          "arquivo": "pacotes/Relicario-Atualizacao-1.7.0.exe",
-          "tamanho": 13880812,
-          "sha256": "e7b5dcb11f14a4427ea27f738aa04214275db4a85d11ced3f8dee013365266be"
+          "arquivo": "pacotes/Relicario-Atualizacao-1.8.0.exe",
+          "tamanho": 14023855,
+          "sha256": "28e62a84417b2c60f463a1179dead59012dc559d19899008faa13a6d5dc025cb"
         }
       ]
     }
