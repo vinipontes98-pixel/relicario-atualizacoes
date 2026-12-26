@@ -1,21 +1,20 @@
 {
-  "versao": "1.9.3",
+  "versao": "1.9.4",
   "novidades": [
-    "Build: os itens agora mostram a ficha de cima (armadura, evasão, escudo de energia, dano, crítico e velocidade), o que cada um exige e o efeito de cada runa. Quando o site não informa o total, o app calcula; o sinal ≈ marca conta aproximada.",
-    "Build: as joias trazem os atributos e o raio, com os nomes oficiais em português.",
-    "Build: o conjunto de armas não passa mais do limite. No Mobalytics, a passiva de onde cada ramo sai era contada de novo.",
-    "Build, Maxroll: o que o autor pede em cada peça, a ordem das gemas, as notas da build e as mudanças no guia. As builds já guardadas são lidas de novo sozinhas ao abrir."
+    "Avaliar item: em Anúncios lidos, clique em um item parecido e a ficha completa dele abre ao lado, igual à do item que você está avaliando, com o preço e quando foi anunciado.",
+    "Clique em outro anúncio para trocar de item. Esc fecha primeiro a ficha do lado e depois a avaliação.",
+    "Pelo controle: desça até o anúncio, A abre a ficha e B fecha."
   ],
   "pacotes": [
     {
       "base": "electron-45.8.2_tradutor-13f6ff4888fb",
-      "tamanho": 14163494,
-      "sha256": "7ea0ca3e295bbf48efb54612a22609bd3548abceff2fddc7765ad34d2d32b870",
+      "tamanho": 14167364,
+      "sha256": "ec58e2e41fd1ee02a4bf7c362c6fab8e01f8c54911d14b09398279f63b7c815d",
       "partes": [
         {
-          "arquivo": "pacotes/Relicario-Atualizacao-1.9.3.exe",
-          "tamanho": 14163494,
-          "sha256": "7ea0ca3e295bbf48efb54612a22609bd3548abceff2fddc7765ad34d2d32b870"
+          "arquivo": "pacotes/Relicario-Atualizacao-1.9.4.exe",
+          "tamanho": 14167364,
+          "sha256": "ec58e2e41fd1ee02a4bf7c362c6fab8e01f8c54911d14b09398279f63b7c815d"
         }
       ]
     }
