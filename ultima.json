@@ -1,20 +1,19 @@
 {
-  "versao": "1.9.4",
+  "versao": "1.9.5",
   "novidades": [
-    "Avaliar item: em Anúncios lidos, clique em um item parecido e a ficha completa dele abre ao lado, igual à do item que você está avaliando, com o preço e quando foi anunciado.",
-    "Clique em outro anúncio para trocar de item. Esc fecha primeiro a ficha do lado e depois a avaliação.",
-    "Pelo controle: desça até o anúncio, A abre a ficha e B fecha."
+    "O app agora procura versão nova a cada 10 minutos e baixa sozinho.",
+    "Quando a versão nova estiver pronta, aparece uma notificação com Reiniciar agora e Depois. Durante o jogo ela é só um aviso rápido, sem botões: eles aparecem quando você sai do jogo."
   ],
   "pacotes": [
     {
       "base": "electron-45.8.2_tradutor-13f6ff4888fb",
-      "tamanho": 14167364,
-      "sha256": "ec58e2e41fd1ee02a4bf7c362c6fab8e01f8c54911d14b09398279f63b7c815d",
+      "tamanho": 14166612,
+      "sha256": "a6c4555c186d1333b7c5cc21c275d3fe1f31cc4a907eb3d3c03e6af25c94b0c4",
       "partes": [
         {
-          "arquivo": "pacotes/Relicario-Atualizacao-1.9.4.exe",
-          "tamanho": 14167364,
-          "sha256": "ec58e2e41fd1ee02a4bf7c362c6fab8e01f8c54911d14b09398279f63b7c815d"
+          "arquivo": "pacotes/Relicario-Atualizacao-1.9.5.exe",
+          "tamanho": 14166612,
+          "sha256": "a6c4555c186d1333b7c5cc21c275d3fe1f31cc4a907eb3d3c03e6af25c94b0c4"
         }
       ]
     }
