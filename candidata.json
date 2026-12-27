@@ -1,22 +1,21 @@
 {
-  "versao": "1.13.0",
+  "versao": "1.14.0",
   "novidades": [
-    "Filtro de loot: agora você cria os seus filtros. Dá para ter vários, duplicar, dar nome e mandar um para um amigo por código.",
-    "Sete níveis de rigor, de Leve a Só o melhor. Com um clique o app grava também um arquivo por nível, para você trocar dentro do jogo.",
-    "Rigor separado para cada tipo de item, armas e armaduras que você não usa escondidas, e mínimo para pedra-guia, gema e ouro.",
-    "Minhas regras: mostre ou esconda por item, tipo, raridade, nível, qualidade, encaixes, defesa e mais, com a cor, o som e a marca no mapa que você quiser.",
-    "A prévia ao lado mostra como os itens caem no chão, nos mapas e na campanha, antes de você abrir o jogo."
+    "Aba nova: Fim de jogo. O que fazer depois da campanha, na ordem, com lugar para marcar o que você já fez.",
+    "Ranking de 15 formas de farmar, pelo ganho por hora que jogadores relataram. Escolha o investimento e a força do seu personagem e a ordem muda.",
+    "Cada mecânica traz o passo a passo, mapas, tábuas, bônus do atlas e opções de investimento baixo, médio e alto.",
+    "O que vender aparece com o preço de agora na sua liga, e um botão copia a busca que acha as tábuas certas no baú."
   ],
   "pacotes": [
     {
       "base": "electron-45.8.2_tradutor-13f6ff4888fb",
-      "tamanho": 14250548,
-      "sha256": "dd3a6e1d0bc809fc4015b585bd6081b48058cd3d9ff918194d259d96ffd01464",
+      "tamanho": 14266694,
+      "sha256": "3c8bbb1f039ebb0bd272d0d47976bcb6f411977de5a3631053c61306552456bd",
       "partes": [
         {
-          "arquivo": "pacotes/Relicario-Atualizacao-1.13.0.exe",
-          "tamanho": 14250548,
-          "sha256": "dd3a6e1d0bc809fc4015b585bd6081b48058cd3d9ff918194d259d96ffd01464"
+          "arquivo": "pacotes/Relicario-Atualizacao-1.14.0.exe",
+          "tamanho": 14266694,
+          "sha256": "3c8bbb1f039ebb0bd272d0d47976bcb6f411977de5a3631053c61306552456bd"
         }
       ]
     }
