@@ -1,20 +1,20 @@
 {
-  "versao": "1.10.0",
+  "versao": "1.11.0",
   "novidades": [
-    "Build: o botão Levar para o jogo grava a build no planejador oficial do Path of Exile 2. No jogo, abra a árvore de passivas, clique no ícone azul no canto de cima, à esquerda, e escolha a build.",
-    "O jogo passa a mostrar o caminho das passivas, as gemas com a ordem de prioridade e, em cada peça, os atributos que a build pede, em português.",
-    "Em guias por nível dá para levar o guia inteiro: ele troca de etapa sozinho conforme você sobe de nível."
+    "Aba nova: Filtro de loot. O app cria um filtro na pasta do jogo em que o destaque no chão segue o preço de hoje na sua liga.",
+    "Você escolhe as faixas de preço, o som, o que esconder e qual filtro fica por baixo: o da comunidade ou o que você já usa.",
+    "O app confere os preços de hora em hora e troca o arquivo quando um item muda de faixa. No jogo, clique em recarregar nas opções do filtro para valer."
   ],
   "pacotes": [
     {
       "base": "electron-45.8.2_tradutor-13f6ff4888fb",
-      "tamanho": 14216183,
-      "sha256": "0bbe972b12f1b7cc3411e712611321073cf779126ee13d4791b3b3d56d273314",
+      "tamanho": 14224629,
+      "sha256": "af6967fc05eaec3c7747c0f41d761088493e9686c8e82efd833fc844a442e337",
       "partes": [
         {
-          "arquivo": "pacotes/Relicario-Atualizacao-1.10.0.exe",
-          "tamanho": 14216183,
-          "sha256": "0bbe972b12f1b7cc3411e712611321073cf779126ee13d4791b3b3d56d273314"
+          "arquivo": "pacotes/Relicario-Atualizacao-1.11.0.exe",
+          "tamanho": 14224629,
+          "sha256": "af6967fc05eaec3c7747c0f41d761088493e9686c8e82efd833fc844a442e337"
         }
       ]
     }
