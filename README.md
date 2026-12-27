@@ -4,6 +4,10 @@
 
 Abra o arquivo baixado e siga as telas. Ele busca o resto do app sozinho (cerca de 150 MB). Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informações** e em **Executar assim mesmo**: o instalador não tem assinatura digital paga.
 
+## En español
+
+**[Descargar Relicário para Windows](https://github.com/vinipontes98-pixel/relicario-atualizacoes/raw/main/Relicario-Instalar.exe)**. Las pantallas del instalador están en portugués; la app se abre en español si tu Windows está en español. También puedes cambiarla en **Configurações → Mercado → Idioma do app**.
+
 ## O que há aqui
 
 Pacotes que o app **Relicário** baixa para se atualizar sozinho. O Relicário é um overlay de preços para Path of Exile 2 no Windows.

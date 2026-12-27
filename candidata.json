@@ -1,21 +1,20 @@
 {
-  "versao": "1.17.0",
+  "versao": "1.18.0",
   "novidades": [
-    "Criação passo a passo: na avaliação, abra a Ajuda de criação, marque os atributos que você quer e o app diz qual orbe, essência ou presságio usar agora, a chance de sair e quanto custa em média.",
-    "Usou a moeda? Avalie o item de novo: o que você marcou continua, e o plano é refeito a partir do que saiu.",
-    "Preços em cima do Ritual e da Expedição: com a janela aberta no jogo, aperte Ctrl+Alt+R e cada item mostra quanto vale. O melhor fica em amarelo.",
-    "O app só olha a tela na hora em que você aperta o atalho, lê no seu computador e não clica em nada. Jogue em janela sem bordas."
+    "Relicário en español: toda la app, las guías y los nombres de los objetos. Configurações, Mercado, Idioma do app.",
+    "O app agora também existe em espanhol: telas, guias, nomes e atributos dos itens, e a leitura do jogo em espanhol. Quem usa o Windows em espanhol já abre assim; os outros continuam em português.",
+    "Para trocar, vá em Configurações, Mercado, Idioma do app. O app só reabre quando você clica. O jogo precisa estar no mesmo idioma do app ou em inglês."
   ],
   "pacotes": [
     {
       "base": "electron-45.8.2_tradutor-13f6ff4888fb",
-      "tamanho": 17374522,
-      "sha256": "a10d2b19f79aefd5bf74a274462df0303bcc67a2afe7ac9bc9dc72a5c5c57aec",
+      "tamanho": 21211808,
+      "sha256": "8b482afc1efda009be0edd45d0d780b0bc91be95b8d1866421e1374fdb7a2e88",
       "partes": [
         {
-          "arquivo": "pacotes/Relicario-Atualizacao-1.17.0.exe",
-          "tamanho": 17374522,
-          "sha256": "a10d2b19f79aefd5bf74a274462df0303bcc67a2afe7ac9bc9dc72a5c5c57aec"
+          "arquivo": "pacotes/Relicario-Atualizacao-1.18.0.exe",
+          "tamanho": 21211808,
+          "sha256": "8b482afc1efda009be0edd45d0d780b0bc91be95b8d1866421e1374fdb7a2e88"
         }
       ]
     }
