@@ -1,21 +1,21 @@
 {
-  "versao": "1.14.0",
+  "versao": "1.15.0",
   "novidades": [
-    "Aba nova: Fim de jogo. O que fazer depois da campanha, na ordem, com lugar para marcar o que você já fez.",
-    "Ranking de 15 formas de farmar, pelo ganho por hora que jogadores relataram. Escolha o investimento e a força do seu personagem e a ordem muda.",
-    "Cada mecânica traz o passo a passo, mapas, tábuas, bônus do atlas e opções de investimento baixo, médio e alto.",
-    "O que vender aparece com o preço de agora na sua liga, e um botão copia a busca que acha as tábuas certas no baú."
+    "Fim de jogo: guia dos mestres do atlas. As 12 perks de Doryani, Hilda e Jado, como abrir os pontos e quais usar em cada farm e em cada investimento.",
+    "Buscador: botões para ordenar por preço, do menor para o maior ou do maior para o menor.",
+    "Buscador: clique em um modificador na ficha de um item para ver só itens com ele, do maior para o menor. Clique de novo para inverter.",
+    "Buscador: filtros de fim de jogo para pedras-guia e tábuas, já abertos quando você escolhe um desses tipos. Os atributos das tábuas aparecem separados por mecânica."
   ],
   "pacotes": [
     {
       "base": "electron-45.8.2_tradutor-13f6ff4888fb",
-      "tamanho": 14266694,
-      "sha256": "3c8bbb1f039ebb0bd272d0d47976bcb6f411977de5a3631053c61306552456bd",
+      "tamanho": 14280077,
+      "sha256": "5515f116ee67c0c2249cc4dd048f2c86b21e4156808ef9217cbb91c42323ce79",
       "partes": [
         {
-          "arquivo": "pacotes/Relicario-Atualizacao-1.14.0.exe",
-          "tamanho": 14266694,
-          "sha256": "3c8bbb1f039ebb0bd272d0d47976bcb6f411977de5a3631053c61306552456bd"
+          "arquivo": "pacotes/Relicario-Atualizacao-1.15.0.exe",
+          "tamanho": 14280077,
+          "sha256": "5515f116ee67c0c2249cc4dd048f2c86b21e4156808ef9217cbb91c42323ce79"
         }
       ]
     }
