@@ -1,21 +1,20 @@
 {
-  "versao": "1.19.0",
+  "versao": "1.20.0",
   "novidades": [
-    "Relicário in English: the whole app, the guides and the item names. Configurações, Mercado, Idioma do app.",
-    "Visual novo: cada aba tem uma pintura das classes do jogo e uma cor própria, com ícones do jogo no menu, nos guias, nos filtros e nas listas. Menos preto e vermelho, mais fácil de ler.",
-    "O app agora também existe em inglês. Para trocar, vá em Configurações, Mercado, Idioma do app. Quem já usa o app continua no idioma em que está.",
-    "Revisão do app inteiro nas três línguas, com correções em textos, datas e números."
+    "A pintura do jogo agora ocupa a tela inteira em todas as abas, em transparência atrás do conteúdo.",
+    "Na aba Build, o fundo e o cabeçalho mostram a arte da ascendência da build aberta. São 36 pinturas do jogo no app.",
+    "Fim de jogo, Jornada e Build ganharam cartões ilustrados no lugar dos espaços vazios."
   ],
   "pacotes": [
     {
       "base": "electron-45.8.2_tradutor-13f6ff4888fb",
-      "tamanho": 26634289,
-      "sha256": "cd5b6b83ecdbe856c08f5a331a2ec94f14f62f130d58e48c2249c97478011c2c",
+      "tamanho": 29147008,
+      "sha256": "d3bf1190f143dbcace55cf01d385dfd4e9d42c8031d4ec0011aabcf8d364dbf8",
       "partes": [
         {
-          "arquivo": "pacotes/Relicario-Atualizacao-1.19.0.exe",
-          "tamanho": 26634289,
-          "sha256": "cd5b6b83ecdbe856c08f5a331a2ec94f14f62f130d58e48c2249c97478011c2c"
+          "arquivo": "pacotes/Relicario-Atualizacao-1.20.0.exe",
+          "tamanho": 29147008,
+          "sha256": "d3bf1190f143dbcace55cf01d385dfd4e9d42c8031d4ec0011aabcf8d364dbf8"
         }
       ]
     }
