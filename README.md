@@ -8,6 +8,10 @@ Abra o arquivo baixado e siga as telas. Ele busca o resto do app sozinho (cerca 
 
 **[Descargar Relicário para Windows](https://github.com/vinipontes98-pixel/relicario-atualizacoes/raw/main/Relicario-Instalar.exe)**. Las pantallas del instalador están en portugués; la app se abre en español si tu Windows está en español. También puedes cambiarla en **Configurações → Mercado → Idioma do app**.
 
+## In English
+
+**[Download Relicário for Windows](https://github.com/vinipontes98-pixel/relicario-atualizacoes/raw/main/Relicario-Instalar.exe)**. The installer screens are in Portuguese, and the app first opens in Portuguese and updates itself. After the update, switch it to English in **Configurações → Mercado → Idioma do app → English**.
+
 ## O que há aqui
 
 Pacotes que o app **Relicário** baixa para se atualizar sozinho. O Relicário é um overlay de preços para Path of Exile 2 no Windows.
