@@ -1,20 +1,20 @@
 {
-  "versao": "1.9.6",
+  "versao": "1.10.0",
   "novidades": [
-    "Jornada: Marcar pelo poe.ninja agora usa as esferas em volta da ascendência. Cada uma diz a missão exata, então o app sabe qual dos bônus iguais (como os dois de +30 de Espírito) ainda falta.",
-    "Build, Passivas: passe o mouse em uma esfera para ver o que ela dá e em que lugar da campanha se ganha. A lista Bônus da campanha mostra as que o personagem já tem.",
-    "Build, Passivas: as esferas não contam mais como pontos gastos na árvore, e a da Beira mostra o texto certo (+10% à resistência a dano de frio)."
+    "Build: o botão Levar para o jogo grava a build no planejador oficial do Path of Exile 2. No jogo, abra a árvore de passivas, clique no ícone azul no canto de cima, à esquerda, e escolha a build.",
+    "O jogo passa a mostrar o caminho das passivas, as gemas com a ordem de prioridade e, em cada peça, os atributos que a build pede, em português.",
+    "Em guias por nível dá para levar o guia inteiro: ele troca de etapa sozinho conforme você sobe de nível."
   ],
   "pacotes": [
     {
       "base": "electron-45.8.2_tradutor-13f6ff4888fb",
-      "tamanho": 14168053,
-      "sha256": "d8bedc9a8b3a6e3d2722eee209377f50354858d2365e55566b9b4fa405b0d9dc",
+      "tamanho": 14216183,
+      "sha256": "0bbe972b12f1b7cc3411e712611321073cf779126ee13d4791b3b3d56d273314",
       "partes": [
         {
-          "arquivo": "pacotes/Relicario-Atualizacao-1.9.6.exe",
-          "tamanho": 14168053,
-          "sha256": "d8bedc9a8b3a6e3d2722eee209377f50354858d2365e55566b9b4fa405b0d9dc"
+          "arquivo": "pacotes/Relicario-Atualizacao-1.10.0.exe",
+          "tamanho": 14216183,
+          "sha256": "0bbe972b12f1b7cc3411e712611321073cf779126ee13d4791b3b3d56d273314"
         }
       ]
     }
