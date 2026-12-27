@@ -1,21 +1,22 @@
 {
-  "versao": "1.12.0",
+  "versao": "1.13.0",
   "novidades": [
-    "Guia da campanha por cima do jogo: uma janela pequena mostra o que fazer na área em que você está, o bônus permanente que falta ali e qual é a próxima área.",
-    "Ela só aparece com o jogo na frente, durante a campanha, e não recebe cliques. Para usar, ligue o acompanhamento na aba Jornada; lá você também escolhe o lugar na tela.",
-    "Ctrl + Alt + G mostra ou esconde o guia. Ctrl + Alt + B marca como pego o bônus que está na janela. Os dois atalhos podem ser trocados em Configurações.",
-    "Quando o jogo registra pontos de passiva ganhos, o app marca o bônus sozinho, se só um puder ser."
+    "Filtro de loot: agora você cria os seus filtros. Dá para ter vários, duplicar, dar nome e mandar um para um amigo por código.",
+    "Sete níveis de rigor, de Leve a Só o melhor. Com um clique o app grava também um arquivo por nível, para você trocar dentro do jogo.",
+    "Rigor separado para cada tipo de item, armas e armaduras que você não usa escondidas, e mínimo para pedra-guia, gema e ouro.",
+    "Minhas regras: mostre ou esconda por item, tipo, raridade, nível, qualidade, encaixes, defesa e mais, com a cor, o som e a marca no mapa que você quiser.",
+    "A prévia ao lado mostra como os itens caem no chão, nos mapas e na campanha, antes de você abrir o jogo."
   ],
   "pacotes": [
     {
       "base": "electron-45.8.2_tradutor-13f6ff4888fb",
-      "tamanho": 14233805,
-      "sha256": "12d33e125a9bd4371b218337e43cc122a03b346fcbb60f69dc568329d33e0082",
+      "tamanho": 14250548,
+      "sha256": "dd3a6e1d0bc809fc4015b585bd6081b48058cd3d9ff918194d259d96ffd01464",
       "partes": [
         {
-          "arquivo": "pacotes/Relicario-Atualizacao-1.12.0.exe",
-          "tamanho": 14233805,
-          "sha256": "12d33e125a9bd4371b218337e43cc122a03b346fcbb60f69dc568329d33e0082"
+          "arquivo": "pacotes/Relicario-Atualizacao-1.13.0.exe",
+          "tamanho": 14250548,
+          "sha256": "dd3a6e1d0bc809fc4015b585bd6081b48058cd3d9ff918194d259d96ffd01464"
         }
       ]
     }
