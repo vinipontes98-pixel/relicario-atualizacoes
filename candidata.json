@@ -1,23 +1,21 @@
 {
-  "versao": "1.16.0",
+  "versao": "1.17.0",
   "novidades": [
-    "Avaliar item: o app compara com a peça que o seu personagem usa e mostra o que você ganha e perde em vida, escudo, defesas, resistências, atributos e dano. Para usar, ligue o personagem do poe.ninja em Configurações, Conta.",
-    "Modo iniciante: uma frase direta em cada avaliação, como \"Venda por uns 5 ex\" ou \"Use este\". Dá para desligar em Configurações, Avançado.",
-    "Copiar imagem: o item avaliado, a build e o seu personagem viram uma imagem pronta para colar no Discord, sem nome de conta nem de personagem.",
-    "Jornada: quanto cada mapa rendeu, juntando o diário de mapas com o que entrou no baú, e o resumo da semana com mapas, mortes, rendimento e melhores achados.",
-    "Aviso no celular quando alguém chama você no jogo para comprar um item. Fica na aba Jornada, vem desligado e não manda o nome de ninguém.",
-    "Bloco de notas por cima do jogo, com páginas e imagens: Ctrl + Alt + N mostra ou esconde."
+    "Criação passo a passo: na avaliação, abra a Ajuda de criação, marque os atributos que você quer e o app diz qual orbe, essência ou presságio usar agora, a chance de sair e quanto custa em média.",
+    "Usou a moeda? Avalie o item de novo: o que você marcou continua, e o plano é refeito a partir do que saiu.",
+    "Preços em cima do Ritual e da Expedição: com a janela aberta no jogo, aperte Ctrl+Alt+R e cada item mostra quanto vale. O melhor fica em amarelo.",
+    "O app só olha a tela na hora em que você aperta o atalho, lê no seu computador e não clica em nada. Jogue em janela sem bordas."
   ],
   "pacotes": [
     {
       "base": "electron-45.8.2_tradutor-13f6ff4888fb",
-      "tamanho": 14304697,
-      "sha256": "8c3ec2d47338f52ab1f1f989d6c3ccd62abeac494089661ed19a4d743f99b944",
+      "tamanho": 17374522,
+      "sha256": "a10d2b19f79aefd5bf74a274462df0303bcc67a2afe7ac9bc9dc72a5c5c57aec",
       "partes": [
         {
-          "arquivo": "pacotes/Relicario-Atualizacao-1.16.0.exe",
-          "tamanho": 14304697,
-          "sha256": "8c3ec2d47338f52ab1f1f989d6c3ccd62abeac494089661ed19a4d743f99b944"
+          "arquivo": "pacotes/Relicario-Atualizacao-1.17.0.exe",
+          "tamanho": 17374522,
+          "sha256": "a10d2b19f79aefd5bf74a274462df0303bcc67a2afe7ac9bc9dc72a5c5c57aec"
         }
       ]
     }
