@@ -1,21 +1,18 @@
 {
-  "versao": "1.15.0",
+  "versao": "1.15.1",
   "novidades": [
-    "Fim de jogo: guia dos mestres do atlas. As 12 perks de Doryani, Hilda e Jado, como abrir os pontos e quais usar em cada farm e em cada investimento.",
-    "Buscador: botões para ordenar por preço, do menor para o maior ou do maior para o menor.",
-    "Buscador: clique em um modificador na ficha de um item para ver só itens com ele, do maior para o menor. Clique de novo para inverter.",
-    "Buscador: filtros de fim de jogo para pedras-guia e tábuas, já abertos quando você escolhe um desses tipos. Os atributos das tábuas aparecem separados por mecânica."
+    "Fim de jogo: o mestre do atlas e as perks dele agora ficam dentro de cada farm, junto dos bônus do atlas, e mudam com o investimento. A aba separada saiu."
   ],
   "pacotes": [
     {
       "base": "electron-45.8.2_tradutor-13f6ff4888fb",
-      "tamanho": 14280077,
-      "sha256": "5515f116ee67c0c2249cc4dd048f2c86b21e4156808ef9217cbb91c42323ce79",
+      "tamanho": 14274541,
+      "sha256": "1a090c95ae42be5e4f5febc269702036f8e9c75e202c088fd749be525a74516e",
       "partes": [
         {
-          "arquivo": "pacotes/Relicario-Atualizacao-1.15.0.exe",
-          "tamanho": 14280077,
-          "sha256": "5515f116ee67c0c2249cc4dd048f2c86b21e4156808ef9217cbb91c42323ce79"
+          "arquivo": "pacotes/Relicario-Atualizacao-1.15.1.exe",
+          "tamanho": 14274541,
+          "sha256": "1a090c95ae42be5e4f5febc269702036f8e9c75e202c088fd749be525a74516e"
         }
       ]
     }
