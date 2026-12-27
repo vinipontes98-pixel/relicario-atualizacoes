@@ -1,20 +1,21 @@
 {
-  "versao": "1.11.0",
+  "versao": "1.12.0",
   "novidades": [
-    "Aba nova: Filtro de loot. O app cria um filtro na pasta do jogo em que o destaque no chão segue o preço de hoje na sua liga.",
-    "Você escolhe as faixas de preço, o som, o que esconder e qual filtro fica por baixo: o da comunidade ou o que você já usa.",
-    "O app confere os preços de hora em hora e troca o arquivo quando um item muda de faixa. No jogo, clique em recarregar nas opções do filtro para valer."
+    "Guia da campanha por cima do jogo: uma janela pequena mostra o que fazer na área em que você está, o bônus permanente que falta ali e qual é a próxima área.",
+    "Ela só aparece com o jogo na frente, durante a campanha, e não recebe cliques. Para usar, ligue o acompanhamento na aba Jornada; lá você também escolhe o lugar na tela.",
+    "Ctrl + Alt + G mostra ou esconde o guia. Ctrl + Alt + B marca como pego o bônus que está na janela. Os dois atalhos podem ser trocados em Configurações.",
+    "Quando o jogo registra pontos de passiva ganhos, o app marca o bônus sozinho, se só um puder ser."
   ],
   "pacotes": [
     {
       "base": "electron-45.8.2_tradutor-13f6ff4888fb",
-      "tamanho": 14224629,
-      "sha256": "af6967fc05eaec3c7747c0f41d761088493e9686c8e82efd833fc844a442e337",
+      "tamanho": 14233805,
+      "sha256": "12d33e125a9bd4371b218337e43cc122a03b346fcbb60f69dc568329d33e0082",
       "partes": [
         {
-          "arquivo": "pacotes/Relicario-Atualizacao-1.11.0.exe",
-          "tamanho": 14224629,
-          "sha256": "af6967fc05eaec3c7747c0f41d761088493e9686c8e82efd833fc844a442e337"
+          "arquivo": "pacotes/Relicario-Atualizacao-1.12.0.exe",
+          "tamanho": 14233805,
+          "sha256": "12d33e125a9bd4371b218337e43cc122a03b346fcbb60f69dc568329d33e0082"
         }
       ]
     }
