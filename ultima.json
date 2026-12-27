@@ -1,18 +1,21 @@
 {
-  "versao": "1.20.2",
+  "versao": "1.20.3",
   "novidades": [
-    "Imagens mais nítidas: as pinturas de fundo, os cartões ilustrados e os retratos das classes foram refeitos em tamanho maior e com muito menos compressão."
+    "Mercado: ao abrir o app, os últimos preços aparecem na hora, com o horário deles, e os novos entram no lugar em seguida. Se o poe.ninja estiver fora do ar, a tabela não fica mais vazia.",
+    "Ritual e Expedição: o atalho de preços não espera mais as cotações se renovarem. A Expedição também não espera mais os desenhos dos itens, que só o Ritual usa.",
+    "Fim de jogo: os preços do que cada farm vende aparecem na hora.",
+    "O app usa menos memória ao lado do jogo: as imagens das abas que você já fechou são liberadas."
   ],
   "pacotes": [
     {
       "base": "electron-45.8.2_tradutor-13f6ff4888fb",
-      "tamanho": 38225838,
-      "sha256": "4862e0a02cb1541d725eb9c03a7c0f2bd549749bdc49f4c93545174fce265a33",
+      "tamanho": 38224809,
+      "sha256": "10edfba134641e9a26bf76eadaa5e27b08e3e04e9f6e33cfb2ccb79e78dd61cf",
       "partes": [
         {
-          "arquivo": "pacotes/Relicario-Atualizacao-1.20.2.exe",
-          "tamanho": 38225838,
-          "sha256": "4862e0a02cb1541d725eb9c03a7c0f2bd549749bdc49f4c93545174fce265a33"
+          "arquivo": "pacotes/Relicario-Atualizacao-1.20.3.exe",
+          "tamanho": 38224809,
+          "sha256": "10edfba134641e9a26bf76eadaa5e27b08e3e04e9f6e33cfb2ccb79e78dd61cf"
         }
       ]
     }
