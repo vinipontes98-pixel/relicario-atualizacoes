@@ -1,20 +1,21 @@
 {
-  "versao": "1.18.0",
+  "versao": "1.19.0",
   "novidades": [
-    "Relicário en español: toda la app, las guías y los nombres de los objetos. Configurações, Mercado, Idioma do app.",
-    "O app agora também existe em espanhol: telas, guias, nomes e atributos dos itens, e a leitura do jogo em espanhol. Quem usa o Windows em espanhol já abre assim; os outros continuam em português.",
-    "Para trocar, vá em Configurações, Mercado, Idioma do app. O app só reabre quando você clica. O jogo precisa estar no mesmo idioma do app ou em inglês."
+    "Relicário in English: the whole app, the guides and the item names. Configurações, Mercado, Idioma do app.",
+    "Visual novo: cada aba tem uma pintura das classes do jogo e uma cor própria, com ícones do jogo no menu, nos guias, nos filtros e nas listas. Menos preto e vermelho, mais fácil de ler.",
+    "O app agora também existe em inglês. Para trocar, vá em Configurações, Mercado, Idioma do app. Quem já usa o app continua no idioma em que está.",
+    "Revisão do app inteiro nas três línguas, com correções em textos, datas e números."
   ],
   "pacotes": [
     {
       "base": "electron-45.8.2_tradutor-13f6ff4888fb",
-      "tamanho": 21211808,
-      "sha256": "8b482afc1efda009be0edd45d0d780b0bc91be95b8d1866421e1374fdb7a2e88",
+      "tamanho": 26634289,
+      "sha256": "cd5b6b83ecdbe856c08f5a331a2ec94f14f62f130d58e48c2249c97478011c2c",
       "partes": [
         {
-          "arquivo": "pacotes/Relicario-Atualizacao-1.18.0.exe",
-          "tamanho": 21211808,
-          "sha256": "8b482afc1efda009be0edd45d0d780b0bc91be95b8d1866421e1374fdb7a2e88"
+          "arquivo": "pacotes/Relicario-Atualizacao-1.19.0.exe",
+          "tamanho": 26634289,
+          "sha256": "cd5b6b83ecdbe856c08f5a331a2ec94f14f62f130d58e48c2249c97478011c2c"
         }
       ]
     }
