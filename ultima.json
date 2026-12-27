@@ -1,19 +1,20 @@
 {
-  "versao": "1.9.5",
+  "versao": "1.9.6",
   "novidades": [
-    "O app agora procura versão nova a cada 10 minutos e baixa sozinho.",
-    "Quando a versão nova estiver pronta, aparece uma notificação com Reiniciar agora e Depois. Durante o jogo ela é só um aviso rápido, sem botões: eles aparecem quando você sai do jogo."
+    "Jornada: Marcar pelo poe.ninja agora usa as esferas em volta da ascendência. Cada uma diz a missão exata, então o app sabe qual dos bônus iguais (como os dois de +30 de Espírito) ainda falta.",
+    "Build, Passivas: passe o mouse em uma esfera para ver o que ela dá e em que lugar da campanha se ganha. A lista Bônus da campanha mostra as que o personagem já tem.",
+    "Build, Passivas: as esferas não contam mais como pontos gastos na árvore, e a da Beira mostra o texto certo (+10% à resistência a dano de frio)."
   ],
   "pacotes": [
     {
       "base": "electron-45.8.2_tradutor-13f6ff4888fb",
-      "tamanho": 14166612,
-      "sha256": "a6c4555c186d1333b7c5cc21c275d3fe1f31cc4a907eb3d3c03e6af25c94b0c4",
+      "tamanho": 14168053,
+      "sha256": "d8bedc9a8b3a6e3d2722eee209377f50354858d2365e55566b9b4fa405b0d9dc",
       "partes": [
         {
-          "arquivo": "pacotes/Relicario-Atualizacao-1.9.5.exe",
-          "tamanho": 14166612,
-          "sha256": "a6c4555c186d1333b7c5cc21c275d3fe1f31cc4a907eb3d3c03e6af25c94b0c4"
+          "arquivo": "pacotes/Relicario-Atualizacao-1.9.6.exe",
+          "tamanho": 14168053,
+          "sha256": "d8bedc9a8b3a6e3d2722eee209377f50354858d2365e55566b9b4fa405b0d9dc"
         }
       ]
     }
