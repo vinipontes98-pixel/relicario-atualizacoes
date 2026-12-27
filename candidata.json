@@ -1,18 +1,23 @@
 {
-  "versao": "1.15.1",
+  "versao": "1.16.0",
   "novidades": [
-    "Fim de jogo: o mestre do atlas e as perks dele agora ficam dentro de cada farm, junto dos bônus do atlas, e mudam com o investimento. A aba separada saiu."
+    "Avaliar item: o app compara com a peça que o seu personagem usa e mostra o que você ganha e perde em vida, escudo, defesas, resistências, atributos e dano. Para usar, ligue o personagem do poe.ninja em Configurações, Conta.",
+    "Modo iniciante: uma frase direta em cada avaliação, como \"Venda por uns 5 ex\" ou \"Use este\". Dá para desligar em Configurações, Avançado.",
+    "Copiar imagem: o item avaliado, a build e o seu personagem viram uma imagem pronta para colar no Discord, sem nome de conta nem de personagem.",
+    "Jornada: quanto cada mapa rendeu, juntando o diário de mapas com o que entrou no baú, e o resumo da semana com mapas, mortes, rendimento e melhores achados.",
+    "Aviso no celular quando alguém chama você no jogo para comprar um item. Fica na aba Jornada, vem desligado e não manda o nome de ninguém.",
+    "Bloco de notas por cima do jogo, com páginas e imagens: Ctrl + Alt + N mostra ou esconde."
   ],
   "pacotes": [
     {
       "base": "electron-45.8.2_tradutor-13f6ff4888fb",
-      "tamanho": 14274541,
-      "sha256": "1a090c95ae42be5e4f5febc269702036f8e9c75e202c088fd749be525a74516e",
+      "tamanho": 14304697,
+      "sha256": "8c3ec2d47338f52ab1f1f989d6c3ccd62abeac494089661ed19a4d743f99b944",
       "partes": [
         {
-          "arquivo": "pacotes/Relicario-Atualizacao-1.15.1.exe",
-          "tamanho": 14274541,
-          "sha256": "1a090c95ae42be5e4f5febc269702036f8e9c75e202c088fd749be525a74516e"
+          "arquivo": "pacotes/Relicario-Atualizacao-1.16.0.exe",
+          "tamanho": 14304697,
+          "sha256": "8c3ec2d47338f52ab1f1f989d6c3ccd62abeac494089661ed19a4d743f99b944"
         }
       ]
     }
