@@ -1,20 +1,20 @@
 {
-  "versao": "1.20.0",
+  "versao": "1.20.1",
   "novidades": [
-    "A pintura do jogo agora ocupa a tela inteira em todas as abas, em transparência atrás do conteúdo.",
-    "Na aba Build, o fundo e o cabeçalho mostram a arte da ascendência da build aberta. São 36 pinturas do jogo no app.",
-    "Fim de jogo, Jornada e Build ganharam cartões ilustrados no lugar dos espaços vazios."
+    "Levar para o jogo: a build agora vai para todas as pastas que o jogo pode usar, incluindo a do OneDrive. Antes, com duas pastas, ela podia ir para a que o jogo não lê, e o botão do planejador não aparecia na árvore.",
+    "Depois de gravar, o app mostra em que pasta ficou e o que fazer se a build não aparecer no jogo.",
+    "O filtro de loot também é gravado em todas essas pastas."
   ],
   "pacotes": [
     {
       "base": "electron-45.8.2_tradutor-13f6ff4888fb",
-      "tamanho": 29147008,
-      "sha256": "d3bf1190f143dbcace55cf01d385dfd4e9d42c8031d4ec0011aabcf8d364dbf8",
+      "tamanho": 29147474,
+      "sha256": "77e0c1ed88a8bdeb08b597c5466236b8fe06326aafe5ba9627418d3da220d811",
       "partes": [
         {
-          "arquivo": "pacotes/Relicario-Atualizacao-1.20.0.exe",
-          "tamanho": 29147008,
-          "sha256": "d3bf1190f143dbcace55cf01d385dfd4e9d42c8031d4ec0011aabcf8d364dbf8"
+          "arquivo": "pacotes/Relicario-Atualizacao-1.20.1.exe",
+          "tamanho": 29147474,
+          "sha256": "77e0c1ed88a8bdeb08b597c5466236b8fe06326aafe5ba9627418d3da220d811"
         }
       ]
     }
