@@ -1,21 +1,20 @@
 {
-  "versao": "1.20.3",
+  "versao": "1.21.0",
   "novidades": [
-    "Mercado: ao abrir o app, os últimos preços aparecem na hora, com o horário deles, e os novos entram no lugar em seguida. Se o poe.ninja estiver fora do ar, a tabela não fica mais vazia.",
-    "Ritual e Expedição: o atalho de preços não espera mais as cotações se renovarem. A Expedição também não espera mais os desenhos dos itens, que só o Ritual usa.",
-    "Fim de jogo: os preços do que cada farm vende aparecem na hora.",
-    "O app usa menos memória ao lado do jogo: as imagens das abas que você já fechou são liberadas."
+    "Controle: aperte L3 e R3 juntos no jogo para abrir o app por cima, na aba em que você parou, e de novo para voltar ao jogo. Dá para usar todas as abas sem o mouse.",
+    "Nas telas do app, o direcional anda pelos botões e campos, A aperta, B volta, LB e RB trocam de aba, LT mostra a descrição e o analógico direito rola. Escrever ainda precisa do teclado.",
+    "Os botões que abrem o app podem ser trocados em Configurações, Controle."
   ],
   "pacotes": [
     {
       "base": "electron-45.8.2_tradutor-13f6ff4888fb",
-      "tamanho": 38224809,
-      "sha256": "10edfba134641e9a26bf76eadaa5e27b08e3e04e9f6e33cfb2ccb79e78dd61cf",
+      "tamanho": 37442051,
+      "sha256": "97fb578b51a3675e80f8e60a3936da7df3db23c6b3df306fce533a336178db36",
       "partes": [
         {
-          "arquivo": "pacotes/Relicario-Atualizacao-1.20.3.exe",
-          "tamanho": 38224809,
-          "sha256": "10edfba134641e9a26bf76eadaa5e27b08e3e04e9f6e33cfb2ccb79e78dd61cf"
+          "arquivo": "pacotes/Relicario-Atualizacao-1.21.0.exe",
+          "tamanho": 37442051,
+          "sha256": "97fb578b51a3675e80f8e60a3936da7df3db23c6b3df306fce533a336178db36"
         }
       ]
     }
