@@ -1,19 +1,20 @@
 {
-  "versao": "1.22.1",
+  "versao": "1.23.0",
   "novidades": [
-    "Avaliar item: quando o valor passa de um Chaos Orb, ele aparece em chaos. Abaixo disso continua em exalted e, perto de um Divine Orb, em divine. Vale também para a resposta, o intervalo de preço e o custo da criação.",
-    "Guia da campanha: a janela por cima do jogo ficou transparente, com o jogo aparecendo por trás do texto. Em Jornada, Guia da campanha, dá para escolher quanto."
+    "Visual novo: um mural com três cenas do jogo cobre a janela inteira em todas as abas, no lugar da imagem de um lado e da cor lisa do outro.",
+    "O texto fica em painéis escuros com moldura, e a cena principal aparece livre à direita quando a janela é larga.",
+    "Build: o mural muda com a classe e a ascendência da build aberta."
   ],
   "pacotes": [
     {
       "base": "electron-45.8.2_tradutor-13f6ff4888fb",
-      "tamanho": 43705663,
-      "sha256": "f70656787558caf8eb046318e68f4a60b40b28c031ffb571b4a74bf5fc6a9f4d",
+      "tamanho": 44725187,
+      "sha256": "47ebfa835f3d1f7559fa05f825f5b17a55c3e969515c8b7752526ec1cdd34f31",
       "partes": [
         {
-          "arquivo": "pacotes/Relicario-Atualizacao-1.22.1.exe",
-          "tamanho": 43705663,
-          "sha256": "f70656787558caf8eb046318e68f4a60b40b28c031ffb571b4a74bf5fc6a9f4d"
+          "arquivo": "pacotes/Relicario-Atualizacao-1.23.0.exe",
+          "tamanho": 44725187,
+          "sha256": "47ebfa835f3d1f7559fa05f825f5b17a55c3e969515c8b7752526ec1cdd34f31"
         }
       ]
     }
