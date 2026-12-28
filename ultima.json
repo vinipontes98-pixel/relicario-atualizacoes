@@ -1,20 +1,23 @@
 {
-  "versao": "1.21.0",
+  "versao": "1.22.0",
   "novidades": [
-    "Controle: aperte L3 e R3 juntos no jogo para abrir o app por cima, na aba em que você parou, e de novo para voltar ao jogo. Dá para usar todas as abas sem o mouse.",
-    "Nas telas do app, o direcional anda pelos botões e campos, A aperta, B volta, LB e RB trocam de aba, LT mostra a descrição e o analógico direito rola. Escrever ainda precisa do teclado.",
-    "Os botões que abrem o app podem ser trocados em Configurações, Controle."
+    "Visual novo: em cada aba, uma pintura do jogo aparece inteira de um lado e o texto fica do outro, em fundo liso da cor dela.",
+    "O menu lateral agora mostra o ícone e o nome de cada aba em qualquer tamanho de janela.",
+    "Mercado: mais itens à vista, sem linhas entre eles. O item escolhido mostra o preço, a variação e o histórico sobre a pintura, e as categorias abrem em um menu.",
+    "Fim de jogo: em Por onde ir, um passo fica aberto por vez. Clique em outro para ver o que fazer, ou marque como feito para passar ao próximo.",
+    "Build: a tela inteira pega as cores da ascendência da build aberta, e as builds guardadas ficam no botão Minhas builds.",
+    "A janela de avaliar ficou com letras maiores e a resposta em destaque."
   ],
   "pacotes": [
     {
       "base": "electron-45.8.2_tradutor-13f6ff4888fb",
-      "tamanho": 37442051,
-      "sha256": "97fb578b51a3675e80f8e60a3936da7df3db23c6b3df306fce533a336178db36",
+      "tamanho": 43705565,
+      "sha256": "8e135230d2fe487cae8ec3934c3422221315d54082f150143cc2ec359f64f31f",
       "partes": [
         {
-          "arquivo": "pacotes/Relicario-Atualizacao-1.21.0.exe",
-          "tamanho": 37442051,
-          "sha256": "97fb578b51a3675e80f8e60a3936da7df3db23c6b3df306fce533a336178db36"
+          "arquivo": "pacotes/Relicario-Atualizacao-1.22.0.exe",
+          "tamanho": 43705565,
+          "sha256": "8e135230d2fe487cae8ec3934c3422221315d54082f150143cc2ec359f64f31f"
         }
       ]
     }
