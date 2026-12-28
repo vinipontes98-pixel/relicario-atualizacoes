@@ -1,23 +1,19 @@
 {
-  "versao": "1.22.0",
+  "versao": "1.22.1",
   "novidades": [
-    "Visual novo: em cada aba, uma pintura do jogo aparece inteira de um lado e o texto fica do outro, em fundo liso da cor dela.",
-    "O menu lateral agora mostra o ícone e o nome de cada aba em qualquer tamanho de janela.",
-    "Mercado: mais itens à vista, sem linhas entre eles. O item escolhido mostra o preço, a variação e o histórico sobre a pintura, e as categorias abrem em um menu.",
-    "Fim de jogo: em Por onde ir, um passo fica aberto por vez. Clique em outro para ver o que fazer, ou marque como feito para passar ao próximo.",
-    "Build: a tela inteira pega as cores da ascendência da build aberta, e as builds guardadas ficam no botão Minhas builds.",
-    "A janela de avaliar ficou com letras maiores e a resposta em destaque."
+    "Avaliar item: quando o valor passa de um Chaos Orb, ele aparece em chaos. Abaixo disso continua em exalted e, perto de um Divine Orb, em divine. Vale também para a resposta, o intervalo de preço e o custo da criação.",
+    "Guia da campanha: a janela por cima do jogo ficou transparente, com o jogo aparecendo por trás do texto. Em Jornada, Guia da campanha, dá para escolher quanto."
   ],
   "pacotes": [
     {
       "base": "electron-45.8.2_tradutor-13f6ff4888fb",
-      "tamanho": 43705565,
-      "sha256": "8e135230d2fe487cae8ec3934c3422221315d54082f150143cc2ec359f64f31f",
+      "tamanho": 43705663,
+      "sha256": "f70656787558caf8eb046318e68f4a60b40b28c031ffb571b4a74bf5fc6a9f4d",
       "partes": [
         {
-          "arquivo": "pacotes/Relicario-Atualizacao-1.22.0.exe",
-          "tamanho": 43705565,
-          "sha256": "8e135230d2fe487cae8ec3934c3422221315d54082f150143cc2ec359f64f31f"
+          "arquivo": "pacotes/Relicario-Atualizacao-1.22.1.exe",
+          "tamanho": 43705663,
+          "sha256": "f70656787558caf8eb046318e68f4a60b40b28c031ffb571b4a74bf5fc6a9f4d"
         }
       ]
     }
