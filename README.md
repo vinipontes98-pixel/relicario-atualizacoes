@@ -10,7 +10,7 @@ Abra o arquivo baixado e siga as telas. Ele busca o resto do app sozinho (cerca 
 
 ## In English
 
-**[Download Relicário for Windows](https://github.com/vinipontes98-pixel/relicario-atualizacoes/raw/main/Relicario-Instalar.exe)**. The installer screens are in Portuguese, and the app first opens in Portuguese and updates itself. After the update, switch it to English in **Configurações → Mercado → Idioma do app → English**.
+**[Download Relicário for Windows](https://github.com/vinipontes98-pixel/relicario-atualizacoes/raw/main/Relicario-Instalar.exe)**. The installer screens are in Portuguese; the app opens in English if your Windows is in English. You can also change it in **Configurações → Mercado → Idioma do app**.
 
 ## O que há aqui
 
