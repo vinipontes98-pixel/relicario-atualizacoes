@@ -17,10 +17,19 @@ Abra o arquivo baixado e siga as telas. Ele busca o resto do app sozinho (cerca 
 Pacotes que o app **Relicário** baixa para se atualizar sozinho. O Relicário é um overlay de preços para Path of Exile 2 no Windows.
 
 - `ultima.json`: a versão mais nova, o que mudou nela e os pacotes, com tamanho e SHA-256.
-- `candidata.json`: a próxima versão, ainda em teste. Os apps instalados não olham este arquivo.
+- `candidata.json`: a próxima versão, ainda em teste. Só a recebe quem liga **Receber versões de teste** no app.
+- A partir da versão 1.24.0, as listas levam uma assinatura, e o app recusa qualquer lista que não tenha sido assinada pela pessoa dona do projeto.
 - `Relicario-Instalar.exe` e `instalador/`: o instalador e as partes do app que ele baixa.
 - `pacotes/`: os arquivos em si. Eles atualizam um Relicário já instalado; sozinhos, não instalam o app.
 
 Quem já tem o app não precisa baixar nada: a partir da versão 1.6.0 ele se atualiza sozinho.
 
-O Relicário é um projeto de fã, sem ligação com a Grinding Gear Games.
+## Aviso
+
+O Relicário é um projeto de fã.
+
+This product isn't affiliated with or endorsed by Grinding Gear Games in any way.
+
+Este produto não é afiliado nem endossado pela Grinding Gear Games de nenhuma forma.
+
+Este producto no está afiliado ni respaldado por Grinding Gear Games de ninguna manera.
