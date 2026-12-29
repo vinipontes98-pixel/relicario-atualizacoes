@@ -2,7 +2,7 @@
 
 **[Baixar o Relicário para Windows](https://github.com/vinipontes98-pixel/relicario-atualizacoes/raw/main/Relicario-Instalar.exe)**
 
-Abra o arquivo baixado e siga as telas. Ele busca o resto do app sozinho (cerca de 150 MB). Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informações** e em **Executar assim mesmo**: o instalador não tem assinatura digital paga.
+Abra o arquivo baixado e siga as telas. Ele busca o resto do app sozinho (cerca de 160 MB). Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informações** e em **Executar assim mesmo**: o instalador não tem assinatura digital paga.
 
 ## En español
 
