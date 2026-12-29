@@ -1,26 +1,30 @@
 {
-  "versao": "1.24.0",
+  "versao": "1.25.0",
   "novidades": [
-    "Atualizações mais seguras: o app só aceita versões com a assinatura do Relicário. Se alguém mexer na lista de versões ou no arquivo, ele recusa, avisa e continua na versão que você tem.",
-    "Configurações, Atualizações: opção Receber versões de teste, para quem quer experimentar a próxima versão antes de todo mundo. Vem desligada.",
-    "O aviso de que o Relicário não é afiliado à Grinding Gear Games agora aparece no menu lateral e em Configurações."
+    "Avaliar item: o app agora busca armas pelo DPS e armaduras pela defesa, já com a conta de 20% de qualidade, em vez de somar modificador por modificador. O número de hoje aparece ao lado.",
+    "Avaliar item: cada linha tem mínimo e máximo, e em Mais filtros dá para exigir prefixos e sufixos livres.",
+    "Avaliar item: o botão Só a base mostra quanto custa a peça em branco, para quem vai criar um item.",
+    "Avaliar item: em peças com encaixe vazio, escolha uma runa e veja o DPS ou a defesa como se ela já estivesse lá.",
+    "Mapas: dê uma tecla a cada texto guardado. Com o baú aberto no jogo, ela escreve na busca e procura.",
+    "Configurações, Atalhos: teclas para o chat do jogo, como ir para o refúgio, convidar, propor troca e agradecer. Vêm sem tecla: escolha as que quiser usar.",
+    "Guia da campanha: o mesmo atalho (Ctrl+Alt+G) fecha e abre a janela, e segurar a tecla não faz mais ela piscar. O atalho aparece na própria janela."
   ],
   "pacotes": [
     {
       "base": "electron-45.8.2_tradutor-13f6ff4888fb",
-      "tamanho": 37629775,
-      "sha256": "a3e9f732d1a6e9997931d77861784bf4d95c7bd26bdf895de99ad4f4d1039dc3",
+      "tamanho": 37645342,
+      "sha256": "47f02edc623771c6853c33591b093e90e2c71d67e64c0d4e8e855f3cc41da624",
       "partes": [
         {
-          "arquivo": "pacotes/Relicario-Atualizacao-1.24.0.exe",
-          "tamanho": 37629775,
-          "sha256": "a3e9f732d1a6e9997931d77861784bf4d95c7bd26bdf895de99ad4f4d1039dc3"
+          "arquivo": "pacotes/Relicario-Atualizacao-1.25.0.exe",
+          "tamanho": 37645342,
+          "sha256": "47f02edc623771c6853c33591b093e90e2c71d67e64c0d4e8e855f3cc41da624"
         }
       ]
     }
   ],
   "assinatura": {
     "chave": "principal",
-    "valor": "NTCibTZqhEz0av6st+E7UU/Cks/Vb8ssYRN2gKo5hxF5GQT/EzIoJhfLocSUZYy8aQncU06dY3IveNirqz78Bg=="
+    "valor": "q1no+YQ3kzizNksORTogV8LUdKDaVOKZ9a7Mq3WrpN3FkcqDNqN5QSzJXheEHLFm9xDVp16ItSEEioHde/pOBw=="
   }
 }
