@@ -1,5 +1,5 @@
 {
-  "versao": "1.25.0",
+  "versao": "1.25.2",
   "novidades": [
     "Avaliar item: o app agora busca armas pelo DPS e armaduras pela defesa, já com a conta de 20% de qualidade, em vez de somar modificador por modificador. O número de hoje aparece ao lado.",
     "Avaliar item: cada linha tem mínimo e máximo, e em Mais filtros dá para exigir prefixos e sufixos livres.",
@@ -7,24 +7,25 @@
     "Avaliar item: em peças com encaixe vazio, escolha uma runa e veja o DPS ou a defesa como se ela já estivesse lá.",
     "Mapas: dê uma tecla a cada texto guardado. Com o baú aberto no jogo, ela escreve na busca e procura.",
     "Configurações, Atalhos: teclas para o chat do jogo, como ir para o refúgio, convidar, propor troca e agradecer. Vêm sem tecla: escolha as que quiser usar.",
-    "Guia da campanha: o mesmo atalho (Ctrl+Alt+G) fecha e abre a janela, e segurar a tecla não faz mais ela piscar. O atalho aparece na própria janela."
+    "Guia da campanha: o mesmo atalho (Ctrl+Alt+G) fecha e abre a janela, e segurar a tecla não faz mais ela piscar. O atalho aparece na própria janela.",
+    "Mercado, Baú e Fim de jogo: os ícones dos itens voltaram. O site de onde eles vinham parou de aceitar pedidos do app; agora o app usa as imagens oficiais do jogo."
   ],
   "pacotes": [
     {
       "base": "electron-45.8.2_tradutor-13f6ff4888fb",
-      "tamanho": 37645342,
-      "sha256": "47f02edc623771c6853c33591b093e90e2c71d67e64c0d4e8e855f3cc41da624",
+      "tamanho": 37644262,
+      "sha256": "7764a27e1ba8be2bf52353040d6b802d4a9e60e8101d23381b7492da3c7d7621",
       "partes": [
         {
-          "arquivo": "pacotes/Relicario-Atualizacao-1.25.0.exe",
-          "tamanho": 37645342,
-          "sha256": "47f02edc623771c6853c33591b093e90e2c71d67e64c0d4e8e855f3cc41da624"
+          "arquivo": "pacotes/Relicario-Atualizacao-1.25.2.exe",
+          "tamanho": 37644262,
+          "sha256": "7764a27e1ba8be2bf52353040d6b802d4a9e60e8101d23381b7492da3c7d7621"
         }
       ]
     }
   ],
   "assinatura": {
     "chave": "principal",
-    "valor": "q1no+YQ3kzizNksORTogV8LUdKDaVOKZ9a7Mq3WrpN3FkcqDNqN5QSzJXheEHLFm9xDVp16ItSEEioHde/pOBw=="
+    "valor": "wYe8VEmB0PD3/xQF19biy9+7WCI2gYbv/d3gbkLhjXujcxurMBEI1y38MVfFfb4J8h8gxod4QLgC6JIyr7WmAA=="
   }
 }
